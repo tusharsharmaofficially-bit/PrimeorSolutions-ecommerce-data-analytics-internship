@@ -1,7 +1,5 @@
-# PrimeorSolutions-ecommerce-data-analytics-internship
-![](https://github.com/tusharsharmaofficially-bit/PrimeorSolutions-ecommerce-data-analytics-internship/blob/main/Primeor%20solutions%20logo.png)
-
 # E-Commerce Data Analytics Internship Project — Primeor Solutions
+![](https://github.com/tusharsharmaofficially-bit/PrimeorSolutions-ecommerce-data-analytics-internship/blob/main/Primeor%20solutions%20logo.png)
 
 **Author:** Tushar Sharma  
 **Company:** Primeor Solutions (*"Where Data Drives Strategy and Growth"*)  
