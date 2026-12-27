@@ -31,7 +31,7 @@ Real-world retail datasets routinely contain duplicates, inconsistent date and t
 ```text
 primeor-data-analytics-internship/
 ├── Data Analysis Task list.pdf
-├── EXECUTIVE OVERVIEW SS (POWERBI DASHBOARD SCREENSHOT OF LEVEL-3)
+├── EXECUTIVE OVERVIEW SS (POWERBI DASHBOARD PAGE-1 SCREENSHOT OF LEVEL-3)
 ├── Final Business Insights Report.pdf
 ├── INTERNSHIP_Offer_letter
 ├── level-1-excel/
@@ -44,11 +44,11 @@ primeor-data-analytics-internship/
 │   └── TASK_3_PREPARE_SHORT_INSIGHTS_BASED_ON_SQL_ANALYSIS_2.sql
 └── level-3-powerbi/
     └── TASK_1_&_TASK_2_POWER_BI_DASHBOARD.pbix
-├── PRODUCT & CUSTOMER INSIGHTS SS (POWERBI DASHBOARD SCREENSHOT OF LEVEL-3)    
+├── PRODUCT & CUSTOMER INSIGHTS SS (POWERBI DASHBOARD PAGE-3 SCREENSHOT OF LEVEL-3)    
 ├── primeor solutions logo.png
 ├── PrimeorSolutions_provided_Dataset
 ├── README.md  
-├── SALES ANALYSIS SS (POWERBI DASHBOARD SCREENSHOT OF LEVEL-3)
+├── SALES ANALYSIS SS (POWERBI DASHBOARD PAGE-2 SCREENSHOT OF LEVEL-3)
 
 ```
 
